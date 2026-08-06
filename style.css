@@ -1,0 +1,461 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+html {
+    scroll-behavior: smooth;
+    font-size: 62.5%;
+}
+
+:root {
+    --primary-color: #3b82f6;
+    --bg-dark: #000000;
+    --card-bg: rgba(255, 255, 255, 0.05);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    border: none;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    width: 100%;
+    background-color: var(--bg-dark);
+    color: white;
+    overflow-x: hidden;
+}
+
+.navbar {
+    position: fixed;
+    top: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 120rem;
+    background-color: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(1.5rem);
+    -webkit-backdrop-filter: blur(1.5rem);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 4rem;
+    border-radius: 5rem;
+    border: 0.1rem solid rgba(255, 255, 255, 0.1);
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 2.4rem;
+    color: var(--primary-color);
+    font-weight: 800;
+    transition: 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+.navbar ul {
+    display: flex;
+    gap: 1rem;
+}
+
+.navbar ul li a {
+    font-size: 1.8rem; 
+    padding: 1rem 2.5rem;
+    font-weight: 500;
+    color: white;
+    border-radius: 2rem;
+    transition: 0.3s ease;
+}
+
+.navbar ul li a.active {
+    background: var(--primary-color);
+    color: white;
+    box-shadow: 0 0 1.5rem var(--primary-color);
+}
+
+section {
+    min-height: 100vh;
+    padding: 10rem 9% 5rem;
+}
+
+.home {
+    background: radial-gradient(circle at top right, #02045d, #000);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8rem;
+}
+
+.home-content h1 {
+    font-size: 7rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.home-content h1 span {
+    color: var(--primary-color);
+}
+
+.home-content h3 {
+    font-size: 3rem;
+    margin: 1.5rem 0;
+    font-weight: 600;
+}
+
+.home-content p {
+    font-size: 1.6rem;
+    line-height: 1.8;
+    color: #ccc;
+    max-width: 50rem;
+}
+
+.home-img img {
+    width: 30vw;
+    border-radius: 2rem;
+    box-shadow: 0 0 2rem var(--primary-color);
+    transition: 0.4s ease;
+}
+
+.home-img img:hover {
+    transform: scale(1.02);
+}
+
+.social-icons {
+    margin: 2.5rem 0;
+}
+
+.social-icons a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 4.5rem;
+    height: 4.5rem;
+    border: 0.2rem solid var(--primary-color);
+    font-size: 2rem;
+    border-radius: 50%;
+    color: var(--primary-color);
+    margin-right: 1.5rem;
+    transition: 0.3s ease;
+}
+
+.social-icons a:hover {
+    background-color: var(--primary-color);
+    color: black;
+    box-shadow: 0 0 2rem var(--primary-color);
+    transform: translateY(-0.5rem);
+}
+
+.btn {
+    display: inline-block;
+    padding: 1.2rem 3rem;
+    background: transparent;
+    border: 0.2rem solid var(--primary-color);
+    border-radius: 4rem;
+    font-size: 1.6rem;
+    color: var(--primary-color);
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: var(--primary-color);
+    color: black;
+    box-shadow: 0 0 2rem var(--primary-color);
+}
+
+.projects {
+    background: radial-gradient(circle at top right, #02045d, #000);
+}
+
+.projects h2 {
+    font-size: 4rem;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.section-subtitle {
+    font-size: 1.6rem;
+    text-align: center;
+    display: block;
+    margin-bottom: 4rem;
+    color: #bbb;
+}
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 3rem;
+}
+
+.project-card {
+    background: var(--card-bg);
+    border: 0.1rem solid rgba(255, 255, 255, 0.1);
+    padding: 2.5rem;
+    border-radius: 2rem;
+    transition: 0.4s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-1rem);
+    border-color: var(--primary-color);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.project-card img {
+    width: 100%;
+    border-radius: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.project-card h3 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.project-card p {
+    font-size: 1.4rem;
+    color: #ccc;
+    line-height: 1.6;
+}
+
+.about {
+    background: radial-gradient(circle at top right, #02045d, #000);
+}
+
+.about-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 4rem;
+    border-radius: 3rem;
+    margin-bottom: 4rem;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text p {
+    font-size: 2.2rem;
+    line-height: 1.8;
+    color: #e0e0e0;
+    margin-top: 2.5rem;
+}
+
+.auto-type {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.typed-cursor {
+    font-size: 3.5rem;
+    color: white;
+    opacity: 1;
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+.spotify-wrapper {
+    margin: 3rem auto;
+    max-width: 900px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.spotify-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    width: 100%;
+}
+
+.spotify-title {
+    font-size: 4rem !important;
+    font-weight: 800;
+    text-align: center;
+    margin-top: 8rem;
+    margin-bottom: 4rem;
+    color: white;
+    display: block;
+    width: 100%;
+    text-transform: none;
+}
+ 
+#about h2 {
+    font-size: 4rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.about-text p {
+    margin-bottom: 1.8rem;
+}
+
+.about-text p:last-child {
+    margin-bottom: 0;
+}
+
+.highlight-blue {
+    color: #60a5fa;
+    font-weight: 600;
+}
+
+.highlight-purple {
+    color: #a78bfa;
+    font-weight: 600;
+}
+
+.highlight-green {
+    color: #4ade80;
+    font-weight: 600;
+}
+
+.highlight-pink {
+    color: #f472b6;
+    font-weight: 600;
+}
+
+.highlight-gradient {
+    background: linear-gradient(90deg, #60a5fa, #a78bfa, #f472b6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 700;
+}
+
+.highlightgradient {
+    background: linear-gradient(90deg, #3b82f6, #22d3ee);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 700;
+}
+
+.kotakpython {
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.15), rgba(167, 139, 250, 0.15));
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 0.3rem;
+    border-radius: 2rem;
+    margin-top: 1rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.kotakhtml {
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.15), rgba(167, 139, 250, 0.15));
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 0.3rem;
+    border-radius: 2rem;
+    margin-top: 1rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.kotakcss {
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.15), rgba(167, 139, 250, 0.15));
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 0.3rem;
+    border-radius: 2rem;
+    margin-top: 1rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.kotakjs {
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.15), rgba(167, 139, 250, 0.15));
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 0.3rem;
+    border-radius: 2rem;
+    margin-top: 1rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.kotakc {
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.15), rgba(167, 139, 250, 0.15));
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 0.3rem;
+    border-radius: 2rem;
+    margin-top: 1rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.kotakcplus {
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.15), rgba(167, 139, 250, 0.15));
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 0.3rem;
+    border-radius: 2rem;
+    margin-top: 1rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.kotakhtmlproject {
+    background: linear-gradient(135deg, rgba(255, 247, 0, 0.15), rgba(167, 139, 250, 0.15));
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 0.3rem;
+    border-radius: 2rem;
+    margin-top: 1rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.kotakcssproject {
+    background: linear-gradient(135deg, rgba(255, 247, 0, 0.15), rgba(167, 139, 250, 0.15));
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 0.3rem;
+    border-radius: 2rem;
+    margin-top: 1rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.kotakjsproject {
+    background: linear-gradient(135deg, rgba(255, 247, 0, 0.15), rgba(167, 139, 250, 0.15));
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 0.3rem;
+    border-radius: 2rem;
+    margin-top: 1rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.about-text p {
+    line-height: 2;
+}
+
+.mobile-only-img {
+    display: none;
+}
+
+@media (max-width: 995px) {
+    .about-card {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(1.5rem);
+        -webkit-backdrop-filter: blur(1.5rem);
+        border: 0.1rem solid rgba(255, 255, 255, 0.1);
+        padding: 5rem;
+        border-radius: 4rem;
+        width: 100%;
+        box-shadow: 0 2rem 5rem rgba(0, 0, 0, 0.4);
+    }
+    .navbar { padding: 1.2rem 2rem; }
+    .home { flex-direction: column; text-align: center; gap: 4rem; }
+    .home-content h1 { font-size: 4rem; }
+    .home-img img { width: 60vw; }
+    .home-content p { margin: 0 auto; }
+}   
+
+@media (max-width: 768px) {
+    .spotify-grid {
+        grid-template-columns: 1fr;
+    }
+}

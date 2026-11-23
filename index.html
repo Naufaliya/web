@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>Al's Web</title>
+    <title>Naufaliya's Portfolio</title>
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="mobile.css" media="(max-width: 995px)" />
     <meta charset="UTF-8">
@@ -17,54 +17,55 @@
             <ul>
                 <li><a href="#home" class="active">Home</a></li>
                 <li><a href="#projects">Projects</a></li>
-                <li><a href="#about">About Me</a></li>
+                <!-- <li><a href="#about">About Me</a></li> -->
             </ul>
         </nav>
     </header>
 
     <section id="home" class="home">
         <div class="home-img">
-            <img src="ugm.jpeg" width="300">
+            <img src="ugm.jpeg" alt="Naufaliya Zahra" width="300">
         </div>
         <div class="home-content">
             <h1>Hi, it's <span>Naufaliya</span></h1>
-            <h3 class="typing-text">I love <span class="auto-type"></span></h3>
+            <h3 class="typing-text">I focus on <span class="auto-type"></span></h3>
             <div class="home-img mobile-only-img">
-                <img src="ugm.jpeg" width="300">
+                <img src="ugm.jpeg" alt="Naufaliya Zahra" width="300">
             </div>
 
-            <p> I build digital experiences through UI/UX and web development. 
-                Passionate about exploring IoT and the fast-moving world of AI. 
-                Curious about how technology evolves and how I can grow with it.</p>
+            <p>Electronics & Instrumentation undergraduate at UGM passionate about Instrumentation, IoT Systems, Embedded Engineering, and AI. I focus on building smart sensor systems and bridging physical hardware with intelligent software solutions.</p>
+            
             <div class="social-icons">
-                <a href="https://www.linkedin.com/in/naufaliya-zahra-683854272/" target="_blank">
+                <a href="https://www.linkedin.com/in/naufaliya-zahra-683854272/" target="_blank" aria-label="LinkedIn">
                     <i class="fa-brands fa-linkedin"></i>
                 </a>
                   
-                <a href="https://www.instagram.com/naufaliya.z/" target="_blank">
+                <a href="https://www.instagram.com/naufaliya.z/" target="_blank" aria-label="Instagram">
                     <i class="fa-brands fa-instagram"></i>
                 </a>
                   
-                <a href="" target="_blank">
+                <a href="https://github.com/naufaliya" target="_blank" aria-label="GitHub">
                     <i class="fa-brands fa-github"></i>
                 </a>
                   
-                <a href="mailto:zahranaufaliya@gmail.com">
-                      <i class="fa-solid fa-envelope"></i>
+                <a href="mailto:zahranaufaliya@gmail.com" aria-label="Email">
+                    <i class="fa-solid fa-envelope"></i>
                 </a>
             </div>
             <a href="#" class="btn">Download CV</a>
         </div>
     </section>
+
     <section id="projects" class="projects">
         <h2>My Projects</h2>
         <p class="section-subtitle">Learning through building.</p>
         <div class="projects-container">
+            <!-- Project 1 -->
             <div class="project-card">
-                <img src="project1.jpeg" alt="Project 1">
+                <img src="project1.jpeg" alt="Portfolio Website">
                 <div class="card-content">
                     <h3>Portfolio Website</h3>
-                    <p>Responsive portfolio</p>
+                    <p>Responsive personal portfolio website showcasing engineering projects and technical skills.</p>
                     <div class="tags">
                         <span class="kotakhtmlproject">HTML</span>
                         <span class="kotakcssproject">CSS</span>
@@ -72,21 +73,65 @@
                     </div>
                 </div>
             </div>
+
+            <!-- Project 2 -->
             <div class="project-card">
-                <img src="project2.jpeg" alt="Project 2">
+                <img src="project2.jpeg" alt="Dough's Pantry">
                 <div class="card-content">
                     <h3>Dough's Pantry</h3>
-                    <p>E-commerce-style landing page for a homemade cookie business</p>
+                    <p>E-commerce-style landing page for a homemade cookie business.</p>
                     <div class="tags">
                         <span class="kotakhtmlproject">HTML</span>
                         <span class="kotakcssproject">CSS</span>
                         <span class="kotakjsproject">JavaScript</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card">
+                <img src="project3.jpeg" alt="Computer Vision Dataset">
+                <div class="card-content">
+                    <h3>Computer Vision Dataset</h3>
+                    <p>Image labeling and bounding box annotation using CVAT for Object Detection model training.</p>
+                    <div class="tags">
+                        <span class="kotakhtmlproject">CVAT</span>
+                        <span class="kotakcssproject">Data Annotation</span>
+                        <span class="kotakjsproject">Computer Vision</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4: ARGUS -->
+            <div class="project-card">
+                <img src="project4.jpeg" alt="ARGUS IoT Monitoring System">
+                <div class="card-content">
+                    <h3>ARGUS — IoT Environment & Fire Monitor</h3>
+                    <p>ESP32-S3-based real-time monitoring system for gas, smoke, temperature, and flame detection with a built-in web dashboard and backup power.</p>
+                    <div class="tags">
+                        <span class="kotakhtmlproject">ESP32-S3</span>
+                        <span class="kotakcssproject">IoT & C++</span>
+                        <span class="kotakjsproject">Web Dashboard</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 5: Veteran Business Day -->
+            <div class="project-card">
+                <img src="project5.jpeg" alt="Waste Management Business Model Canvas">
+                <div class="card-content">
+                    <h3>Smart Waste Management App (BMC)</h3>
+                    <p>Semifinalist at Veteran Business Day. Designed a multi-dashboard waste tracking, QR verification, and reward platform prototype.</p>
+                    <div class="tags">
+                        <span class="kotakhtmlproject">Business Model</span>
+                        <span class="kotakcssproject">UI/UX Prototype</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- 
     <section id="about" class="about">
         <div class="about-card">
             <div class="about-text">
@@ -110,19 +155,20 @@
                 The Chainsmokers or Justin Bieber. 
                 I've literally never skipped a day on 
                 Pinterest. It's my go-to for everything from fresh design inspo to random deep-dive articles.</p>
-                    
             </div>
         </div>
            
-            <div class="spotify-wrapper">
-                <h2 class="spotify-title">Favorite Songs</h2>
-                <div class="spotify-grid">
-                    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/3TgMcrV32NUKjEG2ujn9eh?utm_source=generator" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-                    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/2OzhQlSqBEmt7hmkYxfT6m?utm_source=generator" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-                    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/0n8ob8S72lvznoVfiwz4qL?utm_source=generator" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-                    <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/4NBTZtAt1F13VvlSKe6KTl?utm_source=generator" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-                </div> </div>
+        <div class="spotify-wrapper">
+            <h2 class="spotify-title">Favorite Songs</h2>
+            <div class="spotify-grid">
+                <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/3TgMcrV32NUKjEG2ujn9eh?utm_source=generator" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/2OzhQlSqBEmt7hmkYxfT6m?utm_source=generator" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/0n8ob8S72lvznoVfiwz4qL?utm_source=generator" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/4NBTZtAt1F13VvlSKe6KTl?utm_source=generator" width="100%" height="80" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div> 
+        </div>
     </section>
+    -->
 
     <script>
         const links = document.querySelectorAll('.navbar nav ul li a');
@@ -135,39 +181,39 @@
         });
     </script>
 
-<script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
 
-<script>
-    var typed = new Typed(".auto-type", {
-        strings: ["Cats", "Marvel", "Navy Blue", "Chainsmokers"],
-        typeSpeed: 100,
-        backSpeed: 50,
-        loop: true
-    });
-</script>
+    <script>
+        var typed = new Typed(".auto-type", {
+            strings: ["IoT Systems", "Embedded Engineering", "Artificial Intelligence", "Instrumentation"],
+            typeSpeed: 100,
+            backSpeed: 50,
+            loop: true
+        });
+    </script>
 
-<script>
-    let sections = document.querySelectorAll("section");
-    let navLinksScroll = document.querySelectorAll("header nav ul li a");
-    window.onscroll = () => {
-      sections.forEach(sec => {
-        let top = window.scrollY;
-        let offset = sec.offsetTop - 150;
-        let height = sec.offsetHeight;
-        let id = sec.getAttribute("id");
+    <script>
+        let sections = document.querySelectorAll("section");
+        let navLinksScroll = document.querySelectorAll("header nav ul li a");
+        window.onscroll = () => {
+            sections.forEach(sec => {
+                let top = window.scrollY;
+                let offset = sec.offsetTop - 150;
+                let height = sec.offsetHeight;
+                let id = sec.getAttribute("id");
 
-        if(top >= offset && top < offset + height) {
-          navLinksScroll.forEach(links => {
-            links.classList.remove("active");
-            let targetLink = document.querySelector("header nav ul li a[href*=" + id + "]");
-            if (targetLink) {
-                targetLink.classList.add("active");
-            }
-          });
-        }
-      });
-    };
-</script>
+                if(top >= offset && top < offset + height) {
+                    navLinksScroll.forEach(links => {
+                        links.classList.remove("active");
+                        let targetLink = document.querySelector("header nav ul li a[href*=" + id + "]");
+                        if (targetLink) {
+                            targetLink.classList.add("active");
+                        }
+                    });
+                }
+            });
+        };
+    </script>
 
 </body>
 </html>
